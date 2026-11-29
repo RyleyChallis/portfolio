@@ -6,14 +6,6 @@ const projectData = {
     "problem": "Traditional hospitality sites rely on heavy page builders and bloated WordPress themes. Slow load times and clunky layouts cause high-value clients to bounce before submitting an inquiry.",
     "solution": "Zero external frameworks or runtime bloat ensure instantaneous page loads, optimised WebP asset delivery, and frictionless lead capture.",
     "hero": "assets/tipsy.webp"
-  },
-  "cortile": {
-    "title": "Il Cortile | Fine Dining Experience",
-    "subtitle": "An independent Italian restaurant concept rooted in classic courtyard dining, offering artisanal small plates, handmade pasta, and an intimate neighborhood atmosphere.",
-    "metrics": "Zero-Framework Build · Native CSS Layouts",
-    "problem": "High-end dining sites often suffer from slow reservation flows, heavy third-party plugins, and poor mobile responsiveness that degrade the customer experience.",
-    "solution": "Engineered as a zero-bloat web platform with native CSS layout mechanics and fluid typography. Delivers instant menu access and seamless multi-device navigation without sacrificing design prestige or loading speed.",
-    "hero": "assets/cortile1.webp"
   }
 };
 

@@ -641,10 +641,9 @@ img {
 /* PORTFOLIO.HTML START */
 
 #portfolio-page {
-    #tipsy, 
-    #cortile {
+    #alder-form {
         min-height: auto;
-        padding: 75px 0 48px 0;
+        padding: 75px 0;
 
         .row-container {
             gap: 48px;
@@ -688,9 +687,6 @@ img {
             border-radius: 4px;
             box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.15);
         }
-    }
-    #cortile {
-        padding-bottom: 75px;
     }
     #final {
         padding-bottom: 54px;
