@@ -1,0 +1,28 @@
+[
+    {
+        "id": "1",
+        "mainTitle": "Choosing the Perfect Tuscan Vintage",
+        "mainCaption": "Discover the secrets to pairing the right regional Italian wines with your favourite summer dishes.",
+        "heroImage": "assets/article-one.webp",
+        "textOne": "In Tuscany, wine is far more than a simple beverage; it is an enduring expression of history, landscape, and deeply rooted dining traditions. While navigating regional wine lists can often feel overwhelming, understanding a few key principles unlocks a rich world of flavor crafted to elevate every meal.",
+        "textTwo": "To master Tuscan winemaking is to understand Sangiovese, the noble red grape behind the region's most iconic bottles. It shapes the vibrant acidity of youthful Chianti as well as the structured, age-worthy depths of Brunello di Montalcino.",
+        "textThree": "The secret to selecting the ideal bottle lies in matching weight and regional profile. A crisp Vernaccia di San Gimignano brings necessary brightness to fresh seafood, while a bold, velvety Super Tuscan seamlessly complements heavy pasta dishes and rich, slow-roasted meats.",
+        "textFour": "Across different terroirs, these flavor profiles transform remarkably. Sun-drenched coastal vineyards produce approachable, fruit-forward blends, whereas elevated inland hills yields structured, earthy vintages built for refined cellaring.",
+        "imageOne": "assets/ref-three.webp",
+        "imageTwo": "assets/ref-four.webp",
+        "finalText": "Ultimately, the true magic of a Tuscan vintage isn't found in prestige or price tags. It lives in the harmony created around the dinner table—a quiet celebration of good food, shared stories, and time spent together."
+    },
+    {
+        "id": "2",
+        "mainTitle": "The Art of the Italian Breakfast",
+        "mainCaption": "A deep dive into the rich history behind traditional morning pastries, regional espresso rituals, and the timeless beauty of starting the day slowly.",
+        "heroImage": "assets/article-two.webp",
+        "textOne": "In Italy, morning is not a race against the clock; it is a finely tuned ritual centered around the local pasticceria. While the rest of the world rushes through oversized travel mugs and instant blends, the Italian breakfast—or prima colazione—demands a brief but deliberate pause. It is a sensory awakening built on two simple, unyielding pillars: a perfectly pulled shot of espresso and a warm, flaky pastry. ",
+        "textTwo": "To understand this daily art form is to understand the rhythm of Italian life itself. It begins at the marble counter of a neighbourhood bar, where the hiss of the steam wand provides a rhythmic soundtrack to the morning chatter.",
+        "textThree": "The centerpiece of this morning tradition is undoubtedly the cornetto. Often mistaken for its French cousin, the croissant, a true Italian cornetto is distinctively softer, sweeter, and subtly aromatic, frequently laced with hints of orange zest or vanilla bean. Paired with a classic cappuccino—ordered strictly before 11:00 AM—the pairing creates a flawless balance of bitter, rich espresso and delicate, buttery pastry layers.",
+        "textFour": "Across different regions, this morning blueprint shifts beautifully. In Rome, you might find locals ordering a cream-filled maritozzo, while in Sicily, intense summer mornings are greeted with a refreshing almond granita served alongside a warm brioche bun.",
+        "imageOne": "assets/ref-one.webp",
+        "imageTwo": "assets/ref-two.webp",
+        "finalText": "Ultimately, the true magic of the Italian breakfast doesn't just lie within the quality of the wood-roasted coffee beans or the flakiness of the pastry cream. It lies entirely in the shared philosophy of a morning well spent. It is an invitation to slow down, savor a singular moment of sweetness, and set an intentional pace for the day ahead."
+    }
+]
