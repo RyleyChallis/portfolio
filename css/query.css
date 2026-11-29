@@ -292,6 +292,6 @@
         flex-direction: column;
     }
     .btn-tertiary {
-        border-width: 1px;
+        border-width: 0.5px;
     }
 }
