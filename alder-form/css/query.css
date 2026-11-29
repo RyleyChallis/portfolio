@@ -1,0 +1,90 @@
+@media (max-width: 1323px) {
+    #selected {
+        .row-container {
+            display: flex;
+            flex-direction: column;
+            gap: 5rem;
+
+            .selected-card {
+                img {
+                    aspect-ratio: 2 / 1;
+                }
+            }
+        }
+    }
+    #services {
+        .row-container {
+            display: flex;
+            flex-direction: column;
+            gap: 48px;
+        }
+    }
+}
+
+@media (max-width: 992px) {
+    #inquire {
+        & form {
+            flex-direction: column;
+            width: 100%;
+
+            & .left-side, & .right-side {
+                & .form-group {
+                    input, select, textarea {
+                        width: 100%;
+                    }
+                }
+            }
+        }
+        #submit-btn {
+            width: 100%;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding-left: 1.5rem;
+    }
+    p.desktop-only {
+        display: none;
+    }
+    p.mobile-only {
+        display: block !important;
+    }
+    nav {
+        justify-content: flex-start;
+        padding: 1.5rem;
+        gap: 24px;
+
+        a:not(.nav-logo) {
+            display: none;
+        }
+        button {
+            display: block !important;
+        }
+    }
+    #sidebar {
+        button {
+            display: block !important;
+        }
+    }
+    footer {
+        .row-container {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .footer-bottom {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+    }
+}
+
+@media (max-width: 592px) {
+    #hero {
+        .hero-actions {
+            flex-direction: column;
+            margin-right: auto;
+        }
+    }
+}

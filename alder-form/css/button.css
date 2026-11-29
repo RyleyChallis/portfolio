@@ -1,0 +1,62 @@
+.btn-primary {
+    background-color: var(--bronze);
+    color: var(--obsidian);
+    padding: 16px 24px;
+    max-width: fit-content;
+
+    font-size: var(--fs-p);
+    font-family: var(--ff-body);
+    text-decoration: none;
+
+    transition: background-color 0.3s ease;
+    user-select: none;
+    cursor: pointer;
+    white-space: nowrap;
+
+    &:hover {
+        background-color: var(--bronze-hover);
+    }
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 1px solid #9e989062;
+    color: var(--text-two);
+    padding: 16px 24px;
+    width: 100%;
+    height: fit-content;
+    max-width: fit-content;
+    
+    font-size: var(--fs-p);
+    font-family: var(--ff-body);
+    text-decoration: none;
+
+    transition: color 0.3s ease, border-color 0.3s ease;
+    user-select: none;
+    white-space: nowrap;
+
+    &:hover {
+        color: var(--text);
+        border-color: #9e989091;
+    }
+}
+
+#inquire {
+    & #submit-btn {
+        display: block;
+        max-width: 100%;
+        width: 100%;
+        border: none;
+        margin-top: 12px;
+    }
+}
+
+#breakdown-page {
+    #breakdown {
+        .btn-primary {
+            margin: 50px auto;
+
+            display: flex;
+        }
+    }
+}

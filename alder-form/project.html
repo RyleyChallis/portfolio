@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/nav.css">
+    <link rel="stylesheet" href="css/button.css">
+    <link rel="stylesheet" href="css/query.css">
+</head>
+<body id="breakdown-page">
+    <div id="sidebar-overlay" aria-hidden="true"></div>
+    <header>
+        <div id="sidebar">
+            <div class="sidebar-header">
+                <h3>Alder & Form</h3>
+                <button type="button" id="close-btn">&times;</button>
+            </div>
+            <ul class="sidebar-links">
+                <li><a href="#seletced">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#philosophy">Approach</a></li>
+                <li><a href="#inquire">Inquire</a></li>
+            </ul>
+        </div>
+        <nav>
+            <button type="button" id="open-btn">&#9776;</button>
+            <a class="nav-logo" href="/">Alder & Form</a>
+            <ul class="nav-links">
+                <li><a href="#selected">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#philosophy">Approach</a></li>
+                <li><a href="#inquire">Inquire</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+    <section id="hero">
+        <div class="container">
+            <div class="hero-copy">
+                <h1 id="project-title"></h1>
+                <p id="project-description"></p>
+            </div>
+            <div class="hero-actions">
+                <a class="btn-primary" href="">Begin Your Build</a>
+            </div>
+            <div class="hero-image">
+                <img src="" alt="" id="project-hero-img">
+            </div>
+        </div>
+    </section>
+    <section id="breakdown">
+        <div class="container">
+            <h2>The Breakdown</h2>
+            <div class="breakdown-wrapper">
+                <div class="breakdown-meta">
+                    <p><strong>Location:</strong> <span id="project-location"></span></p>
+                    <p><strong>Scope:</strong> <span id="project-scope"></span></p>
+                    <p><strong>Year:</strong> <span id="project-year"></span></p>
+                    <p><strong>Materials:</strong> <span id="project-materials"></span></p>
+                </div>
+                <div class="breakdown-copy">
+                    <p id="project-brief"></p>
+                    <p id="project-execution"></p>
+                </div>
+                <div id="project-gallery" class="gallery-grid"></div>
+            </div>
+            <a class="btn-primary" id="next-project-link" href="#"></a>
+        </div>
+    </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="row-container">
+                <div class="footer-intro">
+                    <h2>Alder & Form.</h2>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h3>Navigation</h3>
+                        <ul>
+                            <li><a href="">Portfolio</a></li>
+                            <li><a href="">Services</a></li>
+                            <li><a href="">Philosophy</a></li>
+                            <li><a href="">Inquire</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Let's Connect</h3>
+                        <ul>
+                            <li><a href="">inquiries@alderandform.co.uk</a></li>
+                            <li><a href="">Instagram</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Alder & Form. All rights reserved.</span>
+                <span>Serving London and the South East.</span>
+            </div>
+        </div>
+    </footer>
+    <script src="data/script.js" defer></script>
+</body>
+</html>

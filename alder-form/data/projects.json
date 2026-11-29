@@ -1,0 +1,86 @@
+{
+    "highgate-woodland-house": {
+        "title": "Highgate Woodland House",
+        "location": "North London",
+        "year": "2026",
+        "scope": "Full Architectural & Interior Scope",
+        "materials": "Smoked English Oak, Honed Basalt, Aged Bronze",
+        "description": "An interior architecture and full-scope design of a secluded multi-story residence, centering on deep natural shadows, raw materials, and layered, dark-toned privacy.",
+        "heroImage": "/assets/dark-one.jpeg",
+        "heroAlt": "Living room inside Highgate Woodland House featuring dark timber paneling and low-profile seating",
+        "brief": "Set against dense woodland in North London, the brief called for reworking a fragmented floor plan into a calm, inward-looking sanctuary. Sightlines were opened toward the tree canopy while heavy acoustic joinery and dark mineral finishes absorb glare.",
+        "execution": "Custom smoked oak wall linings conceal storage and services throughout the ground floor, paired with honed basalt hearths and hand-patinated bronze hardware that will darken naturally with touch.",
+        "gallery": [
+        {
+            "src": "/assets/dark-one.jpeg",
+            "alt": "Custom smoked oak joinery and recessed architectural lighting"
+        },
+        {
+            "src": "/assets/dark-two.jpeg",
+            "alt": "Honed basalt fireplace and monolithic stone bench"
+        },
+        {
+            "src": "/assets/dark-three.webp",
+            "alt": "Primary bedroom overlooking woodland foliage"
+        }
+        ],
+        "nextProjectId": "the-red-house",
+        "nextProjectTitle": "The Red House"
+    },
+    "the-red-house": {
+        "title": "The Red House",
+        "location": "Gloucestershire",
+        "year": "2025",
+        "scope": "Interior Architecture & Joinery",
+        "materials": "Lime Plaster, Quarter-Sawn Oak, Unlacquered Brass",
+        "description": "The transformation of a historic period estate, blending bold heritage hues, hand-painted murals, and bespoke craftsmanship to honor its bohemian and architectural pedigree.",
+        "heroImage": "/assets/p1.jpeg",
+        "heroAlt": "Sitting room at The Red House with deep heritage tones and bespoke timber cabinetry",
+        "brief": "Rather than erasing the idiosyncrasies of this Gloucestershire estate, the architecture leans into its rich history—restoring original stone thresholds while introducing disciplined, modern spatial flow.",
+        "execution": "Bespoke library shelving, breathable mineral lime plasters in deep earth pigments, and tailored upholstery ground the rooms so historic murals and architectural proportions remain the focal point.",
+        "gallery": [
+        {
+            "src": "/assets/p1.jpeg",
+            "alt": "Bespoke library joinery in quarter-sawn oak"
+        },
+        {
+            "src": "/assets/p2.jpeg",
+            "alt": "Dining room with heritage limewash walls and stone hearth"
+        },
+        {
+            "src": "/assets/p3.jpeg",
+            "alt": "Restored staircase landing with unlacquered brass detailing"
+        }
+        ],
+        "nextProjectId": "sussex-stone-house",
+        "nextProjectTitle": "Sussex Stone House"
+    },
+    "sussex-stone-house": {
+        "title": "Sussex Stone House",
+        "location": "East Sussex",
+        "year": "2025",
+        "scope": "Full Architectural & Interior Scope",
+        "materials": "Local Sandstone, Dark European Oak, Terracotta, Brushed Brass",
+        "description": "A quiet rural restoration shaped by textured stone, dark oak joinery, and wide glazing framing dense green gardens, grounded by warm terracotta and brass.",
+        "heroImage": "/assets/modern1.jpeg",
+        "heroAlt": "Primary bedroom in Sussex Stone House with dark oak headboard and garden views",
+        "brief": "Positioned on a sheltered plot in East Sussex, the project stripped back decades of unsympathetic additions to reconnect the interior with its surrounding gardens and rural horizon.",
+        "execution": "Deep-set oak window reveals frame garden views like architectural apertures, while reclaimed terracotta flooring and textured stone walls bring tactile warmth across every threshold.",
+        "gallery": [
+        {
+            "src": "/assets/modern1.jpeg",
+            "alt": "Kitchen and dining space with dark oak cabinetry and terracotta floors"
+        },
+        {
+            "src": "/assets/modern2.jpeg",
+            "alt": "Wide architectural glazing opening onto the East Sussex garden"
+        },
+        {
+            "src": "/assets/modern3.jpeg",
+            "alt": "Bathroom with honed stone basin and brushed brass fittings"
+        }
+        ],
+        "nextProjectId": "highgate-woodland-house",
+        "nextProjectTitle": "Highgate Woodland House"
+    }
+}
