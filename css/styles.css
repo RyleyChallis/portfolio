@@ -244,13 +244,14 @@ img {
         text-align: center;
 
         h1 {
-            max-width: clamp(24ch, 45vw, 58ch);
+            max-width: clamp(24ch, 55vw, 65ch);
             text-transform: uppercase;
             line-height: 1;
             letter-spacing: 3%;
         }
 
         p {
+            max-width: clamp(24ch, 75vw, 85ch);
             a {
                 color: inherit;
                 font-weight: 600;
@@ -259,7 +260,7 @@ img {
         .hero-stats {
             display: flex;
             position: absolute;
-            bottom: 10%;
+            bottom: 4%;
             gap: clamp(1rem, 3vw, 3rem); 
             width: 90%;
             justify-content: center;
