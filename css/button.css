@@ -38,6 +38,7 @@
 }
 
 .btn-tertiary {
+    display: block;
     background-color: var(--white);
     border: 1.5px solid var(--black);
     color: var(--black);

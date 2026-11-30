@@ -207,9 +207,26 @@
     #contact-page #form form .form-container {
         max-width: 100%;
     }
+    section:not(#hero) .container {
+        justify-content: flex-start;
+        align-items: flex-start;
+        text-align: left;
+    }
     h2 {
         text-align: left !important;
         margin-left: 0;
+    }
+    #hero {
+        align-items: flex-start;
+
+        .container {
+            align-items: flex-start;
+            text-align: left;
+
+            .hero-actions {
+                margin-left: 0;
+            }
+        }
     }
     p.subtitle {
         text-align: left;
@@ -262,6 +279,9 @@
     #final h2 {
         padding-left: 0;
     }
+    #final a.btn-tertiary {
+        margin: 36px auto 0 0;
+    }
     #portfolio-page {
         #final h2 {
             max-width: 90%;
@@ -293,5 +313,14 @@
     }
     .btn-tertiary {
         border: 1px solid var(--black) !important;
+    }
+    #alder-form {
+        .project-text {
+            .project-details {
+                ul {
+                    padding-left: 24px !important;
+                }
+            }
+        }
     }
 }
