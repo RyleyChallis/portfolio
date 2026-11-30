@@ -215,7 +215,7 @@ img {
     --fs-h2: clamp(1.5rem, 4.5vw, 1.6rem);
     --fs-h3: clamp(1.155rem, 2vw, 1.25rem);
     --fs-h4: clamp(1rem, 2.15vw, 1.15rem);
-    --fs-p: clamp(0.8rem, 2vw, 0.9rem);
+    --fs-p: clamp(0.9rem, 2vw, 1rem);
     --fs-btn: clamp(0.6rem, 1vw, 0.7rem);
 
     --ff-heading: 'Playfair Display', serif;
