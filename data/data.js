@@ -4,7 +4,7 @@ const projectData = {
     "subtitle": "An editorial architectural and interior design concept engineered for instant page loads and refined visual storytelling.",
     "metrics": "Pure HTML5/CSS3/JS · Zero External Libraries",
     "problem": "Interior and spatial design sites often suffer from bloated builders, heavy photography, and scripts that stall load times past ten seconds. This concept piece set out to prove a visual, gallery-led studio showcase can load fast without losing aesthetic polish or making visitors wait on hero images.",
-    "solution": "Built from scratch in HTML, CSS, and Vanilla JavaScript with lean assets and zero render-blocking bloat, Alder & Form prioritises critical rendering paths. The result is a 100 Lighthouse Performance score Best Practices—delivering near-instant loads while keeping editorial visual hierarchy intact",
+    "solution": "Built from scratch in HTML, CSS, and Vanilla JavaScript with lean assets and zero render-blocking bloat, Alder & Form prioritises critical rendering paths. The result is a 100 Lighthouse Performance score Best Practices—delivering near-instant loads while keeping editorial visual hierarchy intact.",
     "hero": "assets/alder-form.webp"
   }
 };
