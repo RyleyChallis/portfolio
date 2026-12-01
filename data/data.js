@@ -1,10 +1,10 @@
 const projectData = {
-  "tipsy": {
-    "title": "Tipsy Kisses | Luxury Mobile Bar",
+  "alder-form": {
+    "title": "Alder & Form",
     "subtitle": "A premier mobile bar service delivering high-end cocktail experiences, bespoke drink menus, and professional bartending for private events and luxury gatherings.",
     "metrics": "Pure HTML5/CSS3/JS · Zero External Libraries",
-    "problem": "Traditional hospitality sites rely on heavy page builders and bloated WordPress themes. Slow load times and clunky layouts cause high-value clients to bounce before submitting an inquiry.",
-    "solution": "Zero external frameworks or runtime bloat ensure instantaneous page loads, optimised WebP asset delivery, and frictionless lead capture.",
+    "problem": "Interior and spatial design sites often suffer from bloated builders, heavy photography, and scripts that stall load times past ten seconds. This concept piece set out to prove a visual, gallery-led studio showcase can load fast without losing aesthetic polish or making visitors wait on hero images.",
+    "solution": "Built from scratch in HTML, CSS, and Vanilla JavaScript with lean assets and zero render-blocking bloat, Alder & Form prioritises critical rendering paths. The result is a 100 Lighthouse Performance score Best Practices—delivering near-instant loads while keeping editorial visual hierarchy intact",
     "hero": "assets/tipsy.webp"
   }
 };
