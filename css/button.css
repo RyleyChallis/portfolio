@@ -67,6 +67,7 @@
     align-items: center;
     gap: 24px;
     margin: 0 auto;
+    padding-top: 36px;
 
     .btn-secondary {
         border: 1.8px solid var(--white);
@@ -79,5 +80,4 @@
     border: none;
     margin-left: auto;
     margin-right: auto;
-    margin-top: 36px;
 }

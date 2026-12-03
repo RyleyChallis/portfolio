@@ -279,8 +279,9 @@
     #final h2 {
         padding-left: 0;
     }
-    #final a.btn-tertiary {
-        margin: 36px auto 0 0;
+    .final-actions {
+        margin-right: auto;
+        margin-left: 0;
     }
     #portfolio-page {
         #final h2 {

@@ -56,6 +56,7 @@ nav {
 
         li {
             a {
+                font-size: var(--fs-p);
                 text-decoration: none;
                 color: var(--grey);
                 transition: color 0.2s ease;
