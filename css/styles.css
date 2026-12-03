@@ -11,50 +11,6 @@ html, body {
     position: relative;
 }
 
-body.dark-mode {
-    section {
-    min-height: 100vh;
-
-        &#comparison,
-        &#faqs {
-            background-color: #262626;
-        }
-
-        &#hero,
-        &#packages,
-        &#selected,
-        &#process {
-            background-color: var(--black) !important;
-        }
-
-        &#trust,
-        &#final {
-            background-color: var(--green) !important;
-        }
-        h1,
-        h2,
-        h3,
-        h4 {
-            color: var(--white);
-        }
-        p,
-        li,
-        span,
-        button {
-            color: #c5c5c5 !important;
-        }
-        .faq-item {
-            border-color: #363636 !important;
-
-            .faq-question:hover,
-            &.active,
-            .faq-answer {
-                background-color: #2e2e2e !important;
-            }
-        }
-    }
-}
-
 html {
      width: 100vw;
      overflow-x: hidden;
