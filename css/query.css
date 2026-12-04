@@ -9,44 +9,41 @@
     .btn-secondary:hover svg {
         transform: translateX(3px);
     }
-    .btn-tertiary:hover {
-        background-color: var(--black);
-        color: var(--white);
-    }
     .final-actions {
         display: flex;
         align-items: center;
         gap: 24px;
         margin: 0 auto;
 
-        .btn-secondary {
-            border: 1.8px solid var(--white);
+        .btn-tertiary {
+            background-color: var(--green);
             color: var(--white);
-            padding: 15px 23px;
 
             &:hover {
-                border-color: var(--black);
-                background-color: var(--black);
-                color: var(--white);
-                opacity: 1;
+                background-color: var(--white);
+                color: var(--black);
             }
         }
-    }
-    #final .btn-tertiary:hover {
-        background-color: var(--grey);
+        .btn-secondary:hover {
+            background-color: var(--white);
+            color: var(--black);
+        }
     }
     .retainer-button:hover,
     .faq-question:hover {
         background-color: #e0e0e0;
-    }
-    #final a:hover {
-        filter: brightness(80%);
     }
     .footer-links ul li a:hover {
         color: var(--white);
     }
     .nav-links li a:hover {
         color: var(--black);
+    }
+    .faq-question:hover {
+        background-color: #e0e0e0;
+    }
+    .retainer-button:hover {
+        background-color: #e0e0e0 !important;
     }
 }
 

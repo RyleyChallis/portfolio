@@ -43,7 +43,7 @@
     border: 1.5px solid var(--black);
     color: var(--black);
 
-    padding: 16px 24px;
+    padding: 14px 22px;
     text-decoration: none;
     white-space: nowrap;
     max-width: fit-content;
@@ -52,7 +52,7 @@
     font-size: var(--fs-btn);
     font-family: var(--ff-body);
     text-transform: uppercase;
-    transition: background-color 0.3s ease, color 0.3s ease;
+    transition: background-color 0.3s ease, color 0.3s ease, filter 0.3s ease;
 }
 
 .hero-actions {
